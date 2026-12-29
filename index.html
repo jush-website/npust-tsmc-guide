@@ -52,7 +52,7 @@
 
     .progress-fill {
       height: 100%;
-      width: 16.66%;
+      width: 20%;
       background: var(--red);
       transition: width 0.28s ease;
     }
@@ -268,9 +268,9 @@
     }
 
     .split.wide {
-      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-columns: 1.02fr 0.98fr;
       align-items: start;
-      gap: 2.6rem;
+      gap: 2.2rem;
     }
 
     .qr-clean {
@@ -362,103 +362,24 @@
       color: var(--muted);
     }
 
-    /* Slide 4: Simple Password Tester */
-    .pw-tester {
+    /* Slide 3 Right Card: Enrollment & Graduation Converter */
+    .year-card {
       background: var(--soft);
       border: 1px solid var(--line);
       border-radius: 20px;
-      padding: 1.4rem 1.5rem;
+      padding: 1.25rem 1.35rem;
     }
 
-    .pw-tester h3 {
-      margin: 0 0 0.25rem;
+    .year-card h3 {
+      margin: 0 0 0.2rem;
       font-size: 1rem;
       font-weight: 800;
     }
 
-    .pw-input-row {
-      position: relative;
-      margin: 0.9rem 0 1rem;
-    }
-
-    .pw-input-row input {
-      width: 100%;
-      padding: 0.7rem 4rem 0.7rem 0.95rem;
-      border-radius: 12px;
-      border: 1.5px solid #CBD5E1;
-      font-size: 0.95rem;
-      font-family: var(--mono);
-      background: #fff;
-      color: var(--ink);
-    }
-
-    .pw-input-row input:focus {
-      outline: none;
-      border-color: var(--red);
-    }
-
-    .pw-eye {
-      position: absolute;
-      right: 0.5rem;
-      top: 50%;
-      transform: translateY(-50%);
-      border: none;
-      background: #F1F5F9;
-      color: var(--muted);
-      border-radius: 8px;
-      padding: 0.28rem 0.55rem;
-      font-size: 0.76rem;
-      font-weight: 700;
-    }
-
-    .rule-list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 0.55rem;
-    }
-
-    .rule-list li {
-      display: flex;
-      align-items: center;
-      gap: 0.55rem;
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-
-    .rule-list li.ok {
-      color: var(--green);
-      font-weight: 700;
-    }
-
-    .rule-list li.bad {
-      color: var(--red);
-    }
-
-    .r-mark {
-      width: 18px;
-      height: 18px;
-      border-radius: 50%;
-      background: #E2E8F0;
-      color: var(--muted);
-      font-size: 0.72rem;
-      font-weight: 800;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .rule-list li.ok .r-mark { background: #10B981; color: #fff; }
-    .rule-list li.bad .r-mark { background: var(--red); color: #fff; }
-
-    /* Slide 4: Enrollment & Graduation Converter */
     .year-table-wrap {
-      margin-top: 1.5rem;
+      margin-top: 0.85rem;
       border: 1px solid var(--line);
-      border-radius: 18px;
+      border-radius: 14px;
       overflow-x: auto;
       background: var(--white);
     }
@@ -466,17 +387,18 @@
     .year-table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 0.94rem;
+      font-size: 0.86rem;
     }
 
     .year-table thead th {
       text-align: left;
-      padding: 0.72rem 1.1rem;
-      font-size: 0.8rem;
+      padding: 0.58rem 0.7rem;
+      font-size: 0.75rem;
       font-weight: 700;
       color: var(--muted);
       background: var(--soft);
       border-bottom: 1px solid var(--line);
+      white-space: nowrap;
     }
 
     .year-table tbody tr {
@@ -493,66 +415,58 @@
     }
 
     .year-table td {
-      padding: 0.68rem 1.1rem;
+      padding: 0.62rem 0.7rem;
+      white-space: nowrap;
     }
 
     .grade-pill {
       display: inline-block;
-      padding: 0.15rem 0.65rem;
+      padding: 0.12rem 0.55rem;
       border-radius: 999px;
-      font-size: 0.84rem;
+      font-size: 0.8rem;
       font-weight: 800;
       background: #F1F5F9;
       color: var(--ink);
     }
 
-    .grade-pill.grad {
-      background: #ECFDF5;
-      color: var(--green);
-    }
-
-    .ym-code {
+    .ym-strong {
       font-family: var(--mono);
-      font-size: 0.82rem;
-      color: var(--muted);
-      margin-left: 0.45rem;
+      font-weight: 700;
+      color: var(--ink);
     }
 
     .custom-calc {
-      margin-top: 1.15rem;
-      padding: 0.85rem 1.15rem;
-      border-radius: 14px;
-      background: var(--soft);
-      border: 1px solid var(--line);
+      margin-top: 0.85rem;
+      padding-top: 0.8rem;
+      border-top: 1px solid var(--line);
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      font-size: 0.88rem;
+      flex-direction: column;
+      gap: 0.55rem;
+      font-size: 0.82rem;
     }
 
     .calc-controls {
       display: flex;
       align-items: center;
-      gap: 0.5rem;
+      gap: 0.45rem;
       flex-wrap: wrap;
     }
 
     .calc-controls select {
-      padding: 0.36rem 0.65rem;
+      padding: 0.34rem 0.55rem;
       border-radius: 8px;
       border: 1px solid #CBD5E1;
       background: #fff;
       font-family: inherit;
-      font-size: 0.86rem;
+      font-size: 0.8rem;
       font-weight: 700;
       color: var(--ink);
     }
 
     .calc-output {
-      font-weight: 800;
+      font-weight: 700;
       color: var(--ink);
+      font-size: 0.86rem;
     }
 
     .calc-output strong {
@@ -560,7 +474,7 @@
       font-family: var(--mono);
     }
 
-    /* Slide 5: Minimal Toggle */
+    /* Slide 4: Minimal Toggle */
     .seg-toggle {
       display: inline-flex;
       background: var(--soft);
@@ -763,7 +677,7 @@
     <header class="topbar">
       <div class="brand"><strong>國立屏東科技大學</strong> × 台積電智慧製造學程</div>
       <div class="top-actions">
-        <button type="button" class="btn btn-ghost" data-go="6">QR Code</button>
+        <button type="button" class="btn btn-ghost" data-go="5">QR Code</button>
         <button type="button" class="btn btn-ghost hide-sm" id="fsBtn">全螢幕</button>
       </div>
     </header>
@@ -786,7 +700,7 @@
 
           <div style="display:flex; gap:0.75rem; flex-wrap:wrap; justify-content:center;">
             <button type="button" class="btn btn-red" data-go="2">開始簡報 →</button>
-            <button type="button" class="btn btn-outline" data-go="6">直接掃描 QR Code</button>
+            <button type="button" class="btn btn-outline" data-go="5">直接掃描 QR Code</button>
           </div>
         </div>
       </section>
@@ -865,91 +779,73 @@
             <li>
               <span class="step-circle red">4</span>
               <div>
-                <h3>輸入密碼與確認密碼 → 點「註冊」</h3>
-                <p>本頁沒有驗證碼；設定完密碼即可完成建帳。</p>
+                <h3>設定密碼與確認密碼 → 點「註冊」</h3>
+                <p>須滿 <strong>12 碼</strong>、含<strong>大小寫、數字與符號</strong>，且不含姓名或 Email；本頁沒有驗證碼。</p>
               </div>
             </li>
           </ol>
 
-          <div class="pw-tester">
-            <h3>密碼規則即時測試（不儲存）</h3>
-            <p style="margin:0; font-size:0.82rem; color:var(--muted);">可先在這裡測試想設的密碼是否符合官網規範：</p>
+          <div class="year-card">
+            <h3>就學開始與預計畢業年月對照</h3>
+            <p style="margin:0; font-size:0.81rem; color:var(--muted);">對應目前年級直接填入（9 月入學 ～ 6 月畢業）：</p>
 
-            <div class="pw-input-row">
-              <input id="pwTest" type="password" autocomplete="new-password" placeholder="例：Npust#Smart2026" />
-              <button type="button" class="pw-eye" id="pwEye">顯示</button>
+            <div class="year-table-wrap">
+              <table class="year-table">
+                <thead>
+                  <tr>
+                    <th>年級</th>
+                    <th>入學學年</th>
+                    <th>就學開始</th>
+                    <th>預計畢業</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span class="grade-pill">大二</span></td>
+                    <td>114 學年</td>
+                    <td><span class="ym-strong">2025-09</span></td>
+                    <td><span class="ym-strong">2029-06</span></td>
+                  </tr>
+                  <tr>
+                    <td><span class="grade-pill">大三</span></td>
+                    <td>113 學年</td>
+                    <td><span class="ym-strong">2024-09</span></td>
+                    <td><span class="ym-strong">2028-06</span></td>
+                  </tr>
+                  <tr>
+                    <td><span class="grade-pill">大四</span></td>
+                    <td>112 學年</td>
+                    <td><span class="ym-strong">2023-09</span></td>
+                    <td><span class="ym-strong">2027-06</span></td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
 
-            <ul class="rule-list">
-              <li id="rLen"><span class="r-mark">•</span>至少 12 個字元</li>
-              <li id="rCase"><span class="r-mark">•</span>包含大寫與小寫英文字母</li>
-              <li id="rNumSym"><span class="r-mark">•</span>至少 1 個數字與 1 個符號（如 !@#）</li>
-              <li id="rPii"><span class="r-mark">•</span>不包含姓名或 Email 帳號等個人資訊</li>
-            </ul>
+            <div class="custom-calc">
+              <div class="calc-controls">
+                <span style="color:var(--muted); font-weight:700;">延畢／其他學年：</span>
+                <select id="calcRoc" aria-label="入學民國學年">
+                  <option value="110">110 學年</option>
+                  <option value="111">111 學年</option>
+                  <option value="112" selected>112 學年</option>
+                  <option value="113">113 學年</option>
+                  <option value="114">114 學年</option>
+                </select>
+                <select id="calcYears" aria-label="修業年限">
+                  <option value="4" selected>4 年（準時）</option>
+                  <option value="5">5 年（延畢 1 年）</option>
+                  <option value="6">6 年（延畢 2 年）</option>
+                </select>
+              </div>
+              <div class="calc-output" id="calcOutput">就學開始 <strong>2023-09</strong> ～ 預計畢業 <strong>2027-06</strong></div>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- SLIDE 4: Enrollment & Graduation Year Converter -->
+      <!-- SLIDE 4: STEP 2 - Apply for Program 10675 -->
       <section class="slide" data-slide="4">
-        <div class="kicker">填表小幫手・入學與畢業年月換算</div>
-        <h2>就學開始與預計畢業怎麼填？</h2>
-
-        <div class="year-table-wrap">
-          <table class="year-table">
-            <thead>
-              <tr>
-                <th>目前年級</th>
-                <th>入學學年</th>
-                <th>就學開始（填表格式）</th>
-                <th>預計畢業（填表格式）</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><span class="grade-pill">大二</span></td>
-                <td>114 學年</td>
-                <td><strong>2025 年 9 月</strong><span class="ym-code">2025-09</span></td>
-                <td><strong>2029 年 6 月</strong><span class="ym-code">2029-06</span></td>
-              </tr>
-              <tr>
-                <td><span class="grade-pill">大三</span></td>
-                <td>113 學年</td>
-                <td><strong>2024 年 9 月</strong><span class="ym-code">2024-09</span></td>
-                <td><strong>2028 年 6 月</strong><span class="ym-code">2028-06</span></td>
-              </tr>
-              <tr>
-                <td><span class="grade-pill">大四</span></td>
-                <td>112 學年</td>
-                <td><strong>2023 年 9 月</strong><span class="ym-code">2023-09</span></td>
-                <td><strong>2027 年 6 月</strong><span class="ym-code">2027-06</span></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div class="custom-calc">
-          <div class="calc-controls">
-            <span style="color:var(--muted); font-weight:700;">延畢／其他學年自訂換算：</span>
-            <select id="calcRoc" aria-label="入學民國學年">
-              <option value="110">110 學年入學</option>
-              <option value="111">111 學年入學</option>
-              <option value="112" selected>112 學年入學</option>
-              <option value="113">113 學年入學</option>
-              <option value="114">114 學年入學</option>
-            </select>
-            <select id="calcYears" aria-label="修業年限">
-              <option value="4" selected>修業 4 年（準時畢業）</option>
-              <option value="5">修業 5 年（延畢 1 年）</option>
-              <option value="6">修業 6 年（延畢 2 年）</option>
-            </select>
-          </div>
-          <div class="calc-output" id="calcOutput">就學開始 <strong>2023-09</strong> ～ 預計畢業 <strong>2027-06</strong></div>
-        </div>
-      </section>
-
-      <!-- SLIDE 5: STEP 2 - Apply for Program 10675 -->
-      <section class="slide" data-slide="5">
         <div class="kicker green">STEP 2・學程申請（編號 10675）</div>
         <h2>前往屏科大智慧製造學程頁點「申請」</h2>
 
@@ -980,8 +876,8 @@
         </div>
       </section>
 
-      <!-- SLIDE 6: Clean Dual QR Projection Slide -->
-      <section class="slide" data-slide="6">
+      <!-- SLIDE 5: Clean Dual QR Projection Slide -->
+      <section class="slide" data-slide="5">
         <div style="text-align:center;">
           <div class="kicker">掃碼立即開始</div>
           <h2>拿起手機，兩步驟完成報名</h2>
@@ -1020,7 +916,7 @@
 
       <div class="dock-center">
         <div id="dots" style="display:flex; gap:0.45rem; align-items:center;"></div>
-        <span class="page-num" id="pageNum">1 / 6</span>
+        <span class="page-num" id="pageNum">1 / 5</span>
       </div>
 
       <button type="button" class="btn btn-red btn-sm" id="nextBtn">下一頁 →</button>
@@ -1172,37 +1068,7 @@
       document.getElementById("mClose").addEventListener("click", closeZoom);
       qrModal.addEventListener("click", (e) => { if (e.target === qrModal) closeZoom(); });
 
-      // Slide 4: Password Tester
-      const pwTest = document.getElementById("pwTest");
-      const pwEye = document.getElementById("pwEye");
-      pwEye.addEventListener("click", () => {
-        const show = pwTest.type === "password";
-        pwTest.type = show ? "text" : "password";
-        pwEye.textContent = show ? "隱藏" : "顯示";
-      });
-
-      function setRule(id, state) {
-        const li = document.getElementById(id);
-        li.classList.remove("ok", "bad");
-        const m = li.querySelector(".r-mark");
-        if (state === "ok") { li.classList.add("ok"); m.textContent = "✓"; }
-        else if (state === "bad") { li.classList.add("bad"); m.textContent = "✕"; }
-        else { m.textContent = "•"; }
-      }
-
-      pwTest.addEventListener("input", () => {
-        const v = pwTest.value;
-        if (!v) {
-          ["rLen", "rCase", "rNumSym", "rPii"].forEach((id) => setRule(id, "idle"));
-          return;
-        }
-        setRule("rLen", v.length >= 12 ? "ok" : "bad");
-        setRule("rCase", (/[A-Z]/.test(v) && /[a-z]/.test(v)) ? "ok" : "bad");
-        setRule("rNumSym", (/[0-9]/.test(v) && /[^A-Za-z0-9\s]/.test(v)) ? "ok" : "bad");
-        setRule("rPii", "ok");
-      });
-
-      // Slide 4: Custom Year Calculator
+      // Slide 3: Custom Year Calculator
       const calcRoc = document.getElementById("calcRoc");
       const calcYears = document.getElementById("calcYears");
       const calcOutput = document.getElementById("calcOutput");
@@ -1215,7 +1081,7 @@
       calcYears.addEventListener("change", updateCalc);
       updateCalc();
 
-      // Slide 5: Application Mode Toggle
+      // Slide 4: Application Mode Toggle
       const APPLY_FLOWS = {
         existing: [
           { n: "1", c: "green", t: "掃描左側 QR Code 開啟屏科大智慧製造學程頁", d: "確認標題為「國立屏東科技大學 - 智慧製造學程 (113學年度起適用)」。" },
@@ -1253,7 +1119,7 @@
         } else if (e.key === "ArrowLeft" || e.key === "PageUp") {
           e.preventDefault();
           if (idx > 0) go(idx - 1);
-        } else if (/^[1-6]$/.test(e.key)) {
+        } else if (/^[1-5]$/.test(e.key)) {
           go(Number(e.key) - 1);
         }
       });
